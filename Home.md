@@ -10,7 +10,7 @@ Pacote OpenWrt para monitoramento de rede e automação via Telegram. Corre em p
 | [Configuração](Configuracao) | Todas as variáveis de `config.env` explicadas |
 | [Comandos Telegram](Comandos-Telegram) | Referência de todos os comandos do bot |
 | [Arquitetura](Arquitetura) | Estrutura de ficheiros, módulos e fluxo do bot |
-| [Serviços e Logs](Servicos-e-Logs) | Serviços, cron, ficheiros de log e limpeza |
+| [Serviços e Logs](Servicos‐e‐Logs) | Serviços, cron, ficheiros de log e limpeza |
 | [Build e CI](Build) | Build local (Docker), pipeline GitHub Actions, versionamento |
 
 ## Resumo rápido
